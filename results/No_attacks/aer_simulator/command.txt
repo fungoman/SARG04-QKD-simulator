@@ -1,0 +1,3 @@
+#Assuming to run from Tesi_SARG04/src/
+
+python3 sarg04.py -b aer_simulator -s 4096 -d ../results/No_attacks/aer_simulator/ -r 300 -NA

@@ -1,0 +1,3 @@
+#Assuming to run from Tesi_SARG04/src/
+
+python3 sarg04.py -b fake_Athens -s 1024 -d ../results/Intercept_resend_attack_p_change/fake_Athens/1024/p_0_1/ -r 50 -i 0.1

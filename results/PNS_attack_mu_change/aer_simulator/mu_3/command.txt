@@ -1,0 +1,3 @@
+#Assuming to run from Tesi_SARG04/src/
+
+python3 sarg04.py -b aer_simulator -s 8192 -d ../results/PNS_attack_mu_change/aer_simulator/mu_3 -m 3 -r 50

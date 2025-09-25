@@ -1,0 +1,3 @@
+#Assuming to run from Tesi_SARG04/src/
+
+python3 sarg04.py -b fake_Rome -s 4096 -d ../results/Intercept_resend_attack_p_change/fake_Rome/4096/p_0_8/ -r 50 -i 0.8
